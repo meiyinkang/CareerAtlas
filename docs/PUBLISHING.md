@@ -1,0 +1,8 @@
+# CareerAtlas release policy
+
+Only the maintainer should have write access. Contributors use forks and pull requests. The CODEOWNERS file requests a review. It does not enforce one. Configure and verify the corresponding server controls before inviting contributions.
+
+- Target main with a GitHub ruleset. Require pull requests, resolved discussions and the CareerAtlas release checks job from GitHub Actions. Block force pushes and deletion. Disable auto-merge. Do not grant contributor write access. For a solo maintainer use zero required peer approvals, with only the owner able to merge. If another maintainer gets write access require code-owner approval, dismiss stale approvals and arrange independent review for owner-authored changes.
+- Require approval for all outside contributors before running fork workflows. Review workflow changes before approving a run. Keep GitHub Actions tokens read-only, use hosted runners and keep all deployment secrets out of the repository. Never run fork code in a privileged workflow.
+- In Cloudflare Pages select the CareerAtlas repository, use main for production, set preview branch builds to None and use dist as output. Leave the build command empty. The checked-in files are already built. Do not use a deploy hook. Protect Cloudflare administration separately. Restrict its app to the required repository when using a dedicated installation.
+- Test with a documentation-only branch. Confirm the PR triggers validation without a preview deployment. Confirm main remains unchanged until owner merge. Match the production deployment to the merged commit. Check the public URL with qa/verify.py. Never use an unrelated private repository to validate these controls.

@@ -1,0 +1,13 @@
+.DS_Store
+.env*
+*.pem
+*.key
+.venv/
+__pycache__/
+*.zip
+raw/
+release/
+node_modules/
+dist/check.*
+dist/market.*
+dist/mobile-test.html

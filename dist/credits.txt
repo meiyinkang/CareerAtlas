@@ -1,0 +1,67 @@
+CareerAtlas · 24 December 2026
+Source information and adaptations
+
+Exposure data
+Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., Troszyński, M. Generative AI and Jobs: A Refined Global Index of Occupational Exposure. ILO Working Paper 140. Geneva: International Labour Office, 2025. © ILO.
+https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+The appendix was extracted, matched to occupation codes, relabeled, and visualized.
+
+This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation.
+
+Kiran Tomlinson, Sonia Jaffe, Will Wang, Scott Counts and Siddharth Suri. Working with AI: Measuring the Applicability of Generative AI to Occupations, NeurIPS 2026. Data v1.1 linked by occupation and grouped for display. CC BY 4.0.
+https://github.com/microsoft/working-with-ai
+Anthropic Economic Index, robot exposure. Subset matched by occupation. CC BY 4.0.
+https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/robot_exposure
+Eloundou et al. GPTs are GPTs. 2023 human labels matched to task statements. MIT notice distributed in Task-LICENSE.txt.
+https://github.com/openai/GPTs-are-GPTs
+
+Tasks, skills and employment
+O*NET® 31.1 Database, U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under CC BY 4.0. O*NET® is a trademark of USDOL/ETA. Task descriptions selected, related jobs shortened and skill ratings transformed for matching. USDOL/ETA has not approved, endorsed or tested these modifications.
+https://www.onetcenter.org/database.html
+European Commission, ESCO occupation mapping and essential skills, selected and aggregated. CC BY 4.0. https://esco.ec.europa.eu/
+US Bureau of Labor Statistics. Employment Projections Table 1.2 and national Occupational Employment and Wage Statistics, May 2022 and 2025. Calculated employment changes and grouped occupations. https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+Eurostat, lfsa_egai2d (2022 and 2025) and earn_ses22_28 (2022). CareerAtlas calculated changes and matched pay groups. https://ec.europa.eu/eurostat/help/copyright-notice
+
+Gross pay estimates
+CareerAtlas multiplied monthly values by 12 and mapped selected local codes to international groups. Benchmarks show groups, with no adjustment for cost of living. See How it works for individual table links.
+Statistik der Bundesagentur für Arbeit · Entgeltatlas 2025. Calculations by CareerAtlas.
+MPSV ČR, ISPV 2025, wage sector M8r. https://data.mpsv.cz/web/data/ispv-zamestnani
+Statistics Finland, Structure of Earnings, 2025 preliminary, table 15au. CC BY 4.0.
+Statistics Sweden, 2025, SSYK. CC0. https://www.scb.se/en/services/open-data-api/
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Encuesta anual de estructura salarial, table 28186, 2024.
+UK Department for Science, Innovation and Technology, Cyber security skills in the UK labour market 2026. Contains public sector information licensed under the Open Government Licence v3.0. https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+No source endorses CareerAtlas. Editorial suggestions, crosswalk choices and calculations are the publisher's responsibility.
+
+CareerAtlas 0.10.0 · Original software under MIT. Upstream data retain their terms.
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+Germany https://statistik.arbeitsagentur.de/DE/Home/Service/Impressum/impressum_node.html
+Spain https://www.ine.es/aviso_legal/ · https://www.ine.es/jaxiT3/Tabla.htm?t=28186
+Finland https://statfin.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__pra/15au.px/
+Czechia https://www.ispv.cz/archiv/CR_254_MZS_M8r.xlsx
+Sweden https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__AM__AM0110__AM0110A/LoneSpridSektYrk4AN/
+ESCO relations mirror https://github.com/karam-hatem22/esco-dataset
+
+MIT License
+
+Copyright (c) 2026 meiyinkang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
